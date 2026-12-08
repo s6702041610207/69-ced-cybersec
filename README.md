@@ -1,4 +1,8 @@
 # Cyber Security
 
-## Information
-- Sitarin Phalert (POD)
+## Profile
+- Sitarin Phalert (Kaka)
+- รหัสนักศึกษา:6702041610207
+- งานอดิเรก: sketch ภาพ
+- สิ่งที่สนใจ: money
+- ความคาดหวังในวิชานี้: 1.รู้ถึงภัยคุกคาม 2.นำความรู้ไปใช้ป้องกันข้อมูลส่วนตัว 
